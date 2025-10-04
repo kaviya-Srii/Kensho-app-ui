@@ -1,0 +1,127 @@
+/* Main container for the registration form to center it on the page */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5; /* A light grey background */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* The card that holds the form content */
+.register-card {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Style for the main title */
+.register-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #1c1e21; /* A dark, almost black color */
+  margin-bottom: 0.5rem;
+}
+
+/* Subtitle text below the main title */
+.register-subtitle {
+  font-size: 1rem;
+  color: #606770;
+  margin-bottom: 2rem;
+}
+
+/* Container for each form input and its label/errors */
+.form-group {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+/* Style for the input fields */
+.form-control {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+  box-sizing: border-box; /* Ensures padding doesn't affect width */
+  transition: border-color 0.2s;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #4a34d0; /* Highlight color from previous components */
+  box-shadow: 0 0 0 2px rgba(74, 52, 208, 0.2);
+}
+
+/* Style for the main action button */
+.btn-primary {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #4a34d0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:disabled {
+  background-color: #a396e9;
+  cursor: not-allowed;
+}
+
+.btn-primary:not(:disabled):hover {
+  background-color: #3b2aab;
+}
+
+/* Styling for error, success, and general messages */
+.error-message {
+  color: #fa383e;
+  background-color: #ffeef0;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.success-message {
+  color: #2b8a3e;
+  background-color: #e3f9e5;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Styling for the small text for validation errors */
+.validation-error {
+  color: #fa383e;
+  font-size: 0.8rem;
+  margin-top: 4px;
+}
+
+/* Link to switch to the login page */
+.login-link {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: #606770;
+}
+
+.login-link a {
+  color: #4a34d0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
